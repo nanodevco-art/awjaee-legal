@@ -26,4 +26,4 @@ To the extent permitted by applicable law, the developer is not responsible for 
 
 ## Updates and contact
 
-Check the current terms in the app or on the published policy site. For questions, use the developer contact listed on Awjaee’s app-store page or the support contact provided with your copy.
+Check the current terms in the app or on the published policy site. For questions, email Nano Dev Co at nanodevcoqueries@gmail.com.
