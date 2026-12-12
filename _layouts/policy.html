@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="{{ page.lang | default: 'en' }}" dir="{% if page.lang == 'ar' %}rtl{% else %}ltr{% endif %}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title | escape }} · Awjaee</title>
+  <style>
+    html { color-scheme: light dark; }
+    body { max-width: 46rem; margin: auto; padding: 1.25rem; font: 1rem/1.65 system-ui, sans-serif; }
+    nav ul { display: flex; flex-wrap: wrap; gap: 0.5rem 1.25rem; list-style: none; padding: 0; }
+    main { margin-block: 2rem; }
+    footer { border-block-start: 1px solid; padding-block-start: 1rem; }
+    a:focus-visible { outline: 2px solid; outline-offset: 3px; }
+  </style>
+</head>
+<body>
+  <header>
+    <a href="{{ '/' | relative_url }}">Awjaee · <span lang="ar" dir="rtl">أوجاعي</span></a>
+    <nav aria-label="Awjaee policies">
+      <ul lang="en" dir="ltr">
+        <li><a href="{{ '/en/privacy.html' | relative_url }}">Privacy Policy</a></li>
+        <li><a href="{{ '/en/data-privacy.html' | relative_url }}">Data Privacy Notice</a></li>
+        <li><a href="{{ '/en/terms.html' | relative_url }}">Terms of Use</a></li>
+      </ul>
+      <ul lang="ar" dir="rtl">
+        <li><a href="{{ '/ar/privacy.html' | relative_url }}">سياسة الخصوصية</a></li>
+        <li><a href="{{ '/ar/data-privacy.html' | relative_url }}">إشعار خصوصية البيانات</a></li>
+        <li><a href="{{ '/ar/terms.html' | relative_url }}">شروط الاستخدام</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>{{ content }}</main>
+  <footer>
+    {% if page.lang == 'ar' %}
+    يستضيف GitHub Pages هذا الموقع. توضح <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">وثائق GitHub</a> كيفية تسجيل عنوان IP لأغراض الأمان.
+    {% else %}
+    GitHub Pages hosts this site. <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub explains</a> how it logs visitors’ IP addresses for security.
+    {% endif %}
+  </footer>
+</body>
+</html>

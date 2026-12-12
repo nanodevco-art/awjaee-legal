@@ -1,0 +1,25 @@
+---
+layout: policy
+lang: en
+title: Privacy Policy
+---
+
+# Privacy Policy
+
+Awjaee (أوجاعي), published by Nano Dev Co, helps you organize medication schedules, log doses and inventory, and track your menstrual cycle and pregnancy. These features work without creating an Awjaee account.
+
+## What the app handles
+
+The app uses local profile details and preferences, medication and reminder records, and the cycle, symptom, fertility and pregnancy information you choose to enter. It uses those records to show your history, calculate estimates and schedule reminders. Camera, photo and microphone access are used when you choose the corresponding input feature.
+
+## Where your records go
+
+Awjaee stores health records on your device. The app does not send them to an Awjaee server or sync them to an Awjaee account. This app does not sell your health records or use them for advertising.
+
+You choose where to save any backup you export. A storage provider you select may sync that file under its own privacy policy. Device services can show reminders or widget information, and visiting an external reference opens the provider’s site. Google Play may handle update checks under its own privacy policy.
+
+## Your choices and contact
+
+You can review and edit records where they appear in the app, use available delete controls, export a backup, and manage app permissions in your phone settings. The Data Privacy Notice explains local recovery copies, exported files and how to clear stored app data.
+
+For privacy questions or requests about personal data handled by the developer, use the developer contact listed on Awjaee’s app-store page or the support contact provided with your copy. Depending on applicable law, you may have rights to access, obtain a copy, correct or request deletion of personal data, withdraw consent where applicable, and complain to your data protection authority. Please avoid sending prescriptions or health records in your initial message.
