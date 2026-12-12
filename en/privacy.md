@@ -18,8 +18,10 @@ Awjaee stores health records on your device. The app does not send them to an Aw
 
 You choose where to save any backup you export. A storage provider you select may sync that file under its own privacy policy. Device services can show reminders or widget information, and visiting an external reference opens the provider’s site. Google Play may handle update checks under its own privacy policy.
 
+Scanning uses Google ML Kit. Google processes technical diagnostics and usage metrics for this service. The Data Privacy Notice describes what happens to the contents of scans.
+
 ## Your choices and contact
 
 You can review and edit records where they appear in the app, use available delete controls, export a backup, and manage app permissions in your phone settings. The Data Privacy Notice explains local recovery copies, exported files and how to clear stored app data.
 
-For privacy questions or requests about personal data handled by the developer, email Nano Dev Co at nanodevcoqueries@gmail.com. Depending on applicable law, you may have rights to access, obtain a copy, correct or request deletion of personal data, withdraw consent where applicable, and complain to your data protection authority. Please avoid sending prescriptions or health records in your initial message.
+For privacy questions or requests about personal data handled by the developer, email Nano Dev Co at nanodevcoqueries@gmail.com. When you email us, we receive your address and the information you include so we can respond and manage your request. Depending on applicable law, you may have rights to access, obtain a copy, correct or request deletion of personal data, withdraw consent where applicable, and complain to your data protection authority. Please avoid sending prescriptions or health records in your initial message.

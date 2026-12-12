@@ -8,7 +8,9 @@ title: Data Privacy Notice
 
 ## Camera, photos and voice
 
-If you choose to scan a prescription or medication label, the app uses on-device text recognition on a temporary working copy of the image. A photo you select remains in its original location. The recognition provider may need to install language components. The app requests on-device speech recognition for voice entry and does not save an audio recording. If local recognition is unavailable, use manual entry. Review suggested text before saving it to a medication record.
+If you choose to scan a prescription or medication label, the app uses Google ML Kit to read text on the device from a temporary working copy of the image. A photo you select remains in its original location. ML Kit does not send images or extracted text to Google. It can contact Google for model or component updates and send technical data such as performance and usage metrics to help Google operate and improve the service.
+
+The app requests on-device speech recognition for voice entry and does not save an audio recording. If local recognition is unavailable, use manual entry. Review suggested text before saving it to a medication record.
 
 ## Local storage and visibility
 
