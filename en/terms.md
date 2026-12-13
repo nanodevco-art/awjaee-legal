@@ -20,6 +20,10 @@ Cycle, ovulation, due-date and pregnancy estimates can differ from what happens.
 
 Enter information about another person only if you have permission or legal authority to do so. Protect your device and any exported backup. Before restoring an older backup, check which records it contains, because restoration replaces current records.
 
+## Third-party services
+
+Some features use services provided by Google. On Android, you can choose whether to send usage statistics and technical crash reports for app improvement and maintenance. The Privacy Policy describes the data involved and how to change your choice. Availability of third-party services depends on their providers. To the extent permitted by applicable law, the developer is not responsible for interruptions caused by those providers and beyond the developer’s reasonable control.
+
 ## Limits of responsibility
 
 To the extent permitted by applicable law, the developer is not responsible for loss caused by incorrect entries, reliance on estimates or missed reminders, or loss of backup files under your control. These terms preserve any rights, remedies and responsibilities that applicable law does not allow to be limited or excluded.

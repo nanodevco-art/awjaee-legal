@@ -12,6 +12,12 @@ If you choose to scan a prescription or medication label, the app uses Google ML
 
 The app requests on-device speech recognition for voice entry and does not save an audio recording. If local recognition is unavailable, use manual entry. Review suggested text before saving it to a medication record.
 
+## Usage statistics and crash reports
+
+On Android, Google Analytics for Firebase automatically processes general screen views, app sessions and the selected interface language. It also uses an installation-specific identifier and derives an approximate region from the network IP address. Firebase Crashlytics processes technical crash details, such as stack traces, app and device information, and installation identifiers, to help us diagnose problems. Awjaee keeps your health entries, scan contents and voice transcripts out of these Firebase reports.
+
+These services run automatically on Android, and the app does not provide an opt-out. Contact Nano Dev Co at the address in the Privacy Policy for privacy requests about data already transmitted.
+
 ## Local storage and visibility
 
 The app encrypts its main local records and keeps a previous local state for recovery. Medication reminders and the Android home-screen widget can show dose times and, depending on your settings, medication names. If other people can see your device, review the visibility controls in the app and on your phone.
