@@ -22,7 +22,7 @@ Enter information about another person only if you have permission or legal auth
 
 ## Third-party services
 
-Some features use services provided by Google. On Android, you can choose whether to send usage statistics and technical crash reports for app improvement and maintenance. The Privacy Policy describes the data involved and how to change your choice. Availability of third-party services depends on their providers. To the extent permitted by applicable law, the developer is not responsible for interruptions caused by those providers and beyond the developer’s reasonable control.
+Some features use services provided by Google. On Android, usage analytics and technical crash reporting through Google Firebase run automatically. This version does not provide an in-app switch to turn them off. The Privacy Policy and Data Privacy Notice explain what is sent and how to contact us about your privacy rights. Availability of third-party services depends on their providers. To the extent permitted by applicable law, the developer is not responsible for interruptions caused by those providers and beyond the developer’s reasonable control.
 
 ## Limits of responsibility
 
